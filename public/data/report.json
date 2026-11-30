@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T07:29:02.630Z",
+  "generatedAt": "2026-11-30T12:38:55.937Z",
   "network": "mainnet",
   "firstRound": 69,
-  "currentRound": 126,
+  "currentRound": 127,
   "rounds": [
     {
       "roundId": 69,
@@ -1833,25 +1833,25 @@
       "autoVotingUsersCount": 1872,
       "votedForCount": 1534,
       "invalidVotesCount": 275,
-      "rewardsClaimedCount": 0,
-      "totalRelayerRewards": "0.00 B3TR",
-      "totalRelayerRewardsRaw": "0",
-      "estimatedRelayerRewards": "4384.89 B3TR",
-      "estimatedRelayerRewardsRaw": "4384892936615807249338",
-      "numRelayers": 3,
+      "rewardsClaimedCount": 1520,
+      "totalRelayerRewards": "4181.16 B3TR",
+      "totalRelayerRewardsRaw": "4181162174819789853806",
+      "estimatedRelayerRewards": "202.34 B3TR",
+      "estimatedRelayerRewardsRaw": "202340783763484895840",
+      "numRelayers": 4,
       "vthoSpentOnVoting": "21841.98 VTHO",
       "vthoSpentOnVotingRaw": "21841984634057356457465",
-      "vthoSpentOnClaiming": "0.00 VTHO",
-      "vthoSpentOnClaimingRaw": "0",
-      "vthoSpentTotal": "21841.98 VTHO",
-      "vthoSpentTotalRaw": "21841984634057356457465",
+      "vthoSpentOnClaiming": "7159.53 VTHO",
+      "vthoSpentOnClaimingRaw": "7159537910066301045845",
+      "vthoSpentTotal": "29001.52 VTHO",
+      "vthoSpentTotalRaw": "29001522544123657503310",
       "expectedActions": 6136,
-      "completedActions": 4602,
+      "completedActions": 6122,
       "reducedUsersCount": 0,
-      "missedUsersCount": 383,
-      "allActionsOk": true,
-      "actionStatus": "✓ OK (338 skips)",
-      "isRoundEnded": false,
+      "missedUsersCount": 3,
+      "allActionsOk": false,
+      "actionStatus": "⚠ 14 claims missing",
+      "isRoundEnded": true,
       "autoVoterUsersCount": 1672,
       "citizenUsersCount": 200,
       "activeProposalsCount": 0,
@@ -1859,6 +1859,38 @@
       "navigatorGovernanceSkipsCount": 0,
       "autoVoterVotedCount": 1397,
       "citizenVotedCount": 137
+    },
+    {
+      "roundId": 127,
+      "autoVotingUsersCount": 1641,
+      "votedForCount": 1075,
+      "invalidVotesCount": 345,
+      "rewardsClaimedCount": 0,
+      "totalRelayerRewards": "0.00 B3TR",
+      "totalRelayerRewardsRaw": "0",
+      "estimatedRelayerRewards": "3073.57 B3TR",
+      "estimatedRelayerRewardsRaw": "3073578125451564930904",
+      "numRelayers": 3,
+      "vthoSpentOnVoting": "14752.73 VTHO",
+      "vthoSpentOnVotingRaw": "14752738988233136359473",
+      "vthoSpentOnClaiming": "0.00 VTHO",
+      "vthoSpentOnClaimingRaw": "0",
+      "vthoSpentTotal": "14752.73 VTHO",
+      "vthoSpentTotalRaw": "14752738988233136359473",
+      "expectedActions": 5835,
+      "completedActions": 3240,
+      "reducedUsersCount": 0,
+      "missedUsersCount": 648,
+      "allActionsOk": false,
+      "actionStatus": "⚠ 221 not voted",
+      "isRoundEnded": false,
+      "autoVoterUsersCount": 1424,
+      "citizenUsersCount": 217,
+      "activeProposalsCount": 1,
+      "navigatorAllocationSkipsCount": 0,
+      "navigatorGovernanceSkipsCount": 0,
+      "autoVoterVotedCount": 1070,
+      "citizenVotedCount": 5
     }
   ],
   "relayers": [
@@ -3044,12 +3076,23 @@
         {
           "roundId": 126,
           "votedForCount": 1312,
-          "rewardsClaimedCount": 0,
-          "weightedActions": 3936,
-          "actions": 1312,
+          "rewardsClaimedCount": 619,
+          "weightedActions": 4555,
+          "actions": 1931,
           "claimableRewardsRaw": "0",
           "relayerRewardsClaimedRaw": "0",
           "vthoSpentOnVotingRaw": "18027755111044562085048",
+          "vthoSpentOnClaimingRaw": "3358373633934556823866"
+        },
+        {
+          "roundId": 127,
+          "votedForCount": 758,
+          "rewardsClaimedCount": 0,
+          "weightedActions": 2274,
+          "actions": 758,
+          "claimableRewardsRaw": "0",
+          "relayerRewardsClaimedRaw": "0",
+          "vthoSpentOnVotingRaw": "12719733618390917933619",
           "vthoSpentOnClaimingRaw": "0"
         }
       ]
@@ -3445,12 +3488,23 @@
         {
           "roundId": 126,
           "votedForCount": 219,
-          "rewardsClaimedCount": 0,
-          "weightedActions": 657,
-          "actions": 219,
+          "rewardsClaimedCount": 4,
+          "weightedActions": 661,
+          "actions": 223,
           "claimableRewardsRaw": "0",
           "relayerRewardsClaimedRaw": "0",
           "vthoSpentOnVotingRaw": "1600439750572781685784",
+          "vthoSpentOnClaimingRaw": "18638298368754182315"
+        },
+        {
+          "roundId": 127,
+          "votedForCount": 319,
+          "rewardsClaimedCount": 0,
+          "weightedActions": 957,
+          "actions": 319,
+          "claimableRewardsRaw": "0",
+          "relayerRewardsClaimedRaw": "0",
+          "vthoSpentOnVotingRaw": "1942561105319457617536",
           "vthoSpentOnClaimingRaw": "0"
         }
       ]
@@ -5903,12 +5957,23 @@
         {
           "roundId": 126,
           "votedForCount": 3,
+          "rewardsClaimedCount": 3,
+          "weightedActions": 12,
+          "actions": 6,
+          "claimableRewardsRaw": "0",
+          "relayerRewardsClaimedRaw": "0",
+          "vthoSpentOnVotingRaw": "42674250950012686633",
+          "vthoSpentOnClaimingRaw": "5847870577511796301"
+        },
+        {
+          "roundId": 127,
+          "votedForCount": 3,
           "rewardsClaimedCount": 0,
           "weightedActions": 9,
           "actions": 3,
           "claimableRewardsRaw": "0",
           "relayerRewardsClaimedRaw": "0",
-          "vthoSpentOnVotingRaw": "42674250950012686633",
+          "vthoSpentOnVotingRaw": "14805555172760808318",
           "vthoSpentOnClaimingRaw": "0"
         }
       ]
@@ -5948,6 +6013,17 @@
           "relayerRewardsClaimedRaw": "115554616169281810224",
           "vthoSpentOnVotingRaw": "0",
           "vthoSpentOnClaimingRaw": "381154053450000000000"
+        },
+        {
+          "roundId": 126,
+          "votedForCount": 0,
+          "rewardsClaimedCount": 894,
+          "weightedActions": 894,
+          "actions": 894,
+          "claimableRewardsRaw": "0",
+          "relayerRewardsClaimedRaw": "0",
+          "vthoSpentOnVotingRaw": "0",
+          "vthoSpentOnClaimingRaw": "3776678107185478243363"
         }
       ]
     },
