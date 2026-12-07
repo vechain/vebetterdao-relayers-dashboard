@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:55:12.474Z",
+  "generatedAt": "2026-12-07T07:40:35.594Z",
   "network": "mainnet",
   "firstRound": 69,
   "currentRound": 127,
@@ -1868,9 +1868,9 @@
       "rewardsClaimedCount": 0,
       "totalRelayerRewards": "0.00 B3TR",
       "totalRelayerRewardsRaw": "0",
-      "estimatedRelayerRewards": "3883.02 B3TR",
-      "estimatedRelayerRewardsRaw": "3883020325609767937790",
-      "numRelayers": 3,
+      "estimatedRelayerRewards": "3874.04 B3TR",
+      "estimatedRelayerRewardsRaw": "3874048959356892633767",
+      "numRelayers": 5,
       "vthoSpentOnVoting": "17831.76 VTHO",
       "vthoSpentOnVotingRaw": "17831763473323136359473",
       "vthoSpentOnClaiming": "0.00 VTHO",
@@ -3087,13 +3087,13 @@
         {
           "roundId": 127,
           "votedForCount": 1031,
-          "rewardsClaimedCount": 0,
-          "weightedActions": 3093,
-          "actions": 1031,
+          "rewardsClaimedCount": 512,
+          "weightedActions": 3605,
+          "actions": 1543,
           "claimableRewardsRaw": "0",
           "relayerRewardsClaimedRaw": "0",
           "vthoSpentOnVotingRaw": "12723318622330917933619",
-          "vthoSpentOnClaimingRaw": "0"
+          "vthoSpentOnClaimingRaw": "1880952224785307772084"
         }
       ]
     },
@@ -6024,12 +6024,35 @@
           "relayerRewardsClaimedRaw": "648666995826860083552",
           "vthoSpentOnVotingRaw": "0",
           "vthoSpentOnClaimingRaw": "3806961680385478243363"
+        },
+        {
+          "roundId": 127,
+          "votedForCount": 0,
+          "rewardsClaimedCount": 504,
+          "weightedActions": 504,
+          "actions": 504,
+          "claimableRewardsRaw": "0",
+          "relayerRewardsClaimedRaw": "0",
+          "vthoSpentOnVotingRaw": "0",
+          "vthoSpentOnClaimingRaw": "1417449764640004754538"
         }
       ]
     },
     {
       "address": "0x1b666cc9d777e0f0178323e0383b4fc584b42a52",
-      "rounds": []
+      "rounds": [
+        {
+          "roundId": 127,
+          "votedForCount": 0,
+          "rewardsClaimedCount": 196,
+          "weightedActions": 196,
+          "actions": 196,
+          "claimableRewardsRaw": "0",
+          "relayerRewardsClaimedRaw": "0",
+          "vthoSpentOnVotingRaw": "0",
+          "vthoSpentOnClaimingRaw": "739740368800145952342"
+        }
+      ]
     },
     {
       "address": "0xc69179c8efa85787274c2920e791dd344f0297c1",
