@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:47:03.040Z",
+  "generatedAt": "2026-12-28T07:16:11.146Z",
   "network": "mainnet",
   "firstRound": 69,
   "currentRound": 130,
@@ -1964,8 +1964,8 @@
       "rewardsClaimedCount": 0,
       "totalRelayerRewards": "0.00 B3TR",
       "totalRelayerRewardsRaw": "0",
-      "estimatedRelayerRewards": "4601.33 B3TR",
-      "estimatedRelayerRewardsRaw": "4601338015245697735653",
+      "estimatedRelayerRewards": "4594.42 B3TR",
+      "estimatedRelayerRewardsRaw": "4594420863982775951632",
       "numRelayers": 5,
       "vthoSpentOnVoting": "10617.84 VTHO",
       "vthoSpentOnVotingRaw": "10617842327590947371788",
